@@ -1,0 +1,28 @@
+$kind: http-request
+url: "{{baseUrl}}/booking"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"firstname\": \"John\",\r
+
+    \    \"lastname\": \"Doe\",\r
+
+    \    \"totalprice\": 250\r
+
+    }"
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"API should return an error for incomplete booking data\",
+      function () {\r
+
+      \    pm.expect(pm.response.code).to.be.oneOf([400, 500]);\r
+
+      \    // 400 Bad Request / 500 Internal Server Error\r
+
+      \r
+
+      });"
+    language: text/javascript
+order: 4000

@@ -1,0 +1,34 @@
+$kind: http-request
+url: "{{baseUrl}}/auth"
+method: POST
+headers:
+  reason: '"Bad credentials"'
+body:
+  type: json
+  content: "{\r
+
+    \    \"username\": \"invalid_user\",\r
+
+    \    \"password\": \"wrong_password\"\r
+
+    }"
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Invalid credentials should not generate a token\", function ()
+      {\r
+
+      \    pm.response.to.have.status(200);\r
+
+      \r
+
+      \    const response = pm.response.json();\r
+
+      \r
+
+      \    pm.expect(response).to.have.property(\"reason\");\r
+
+      \    pm.expect(response).to.not.have.property(\"token\");\r
+
+      });"
+    language: text/javascript
+order: 3000

@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{baseUrl}}/booking/{{bookingId}}"
+method: PUT
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Unauthenticated update should be rejected\", function () {\r
+
+      \    pm.response.to.have.status(403);\r
+
+      });"
+    language: text/javascript
+order: 2306
