@@ -1,8 +1,6 @@
 $kind: http-request
 url: "{{baseUrl}}/auth"
 method: POST
-headers:
-  reason: '"Bad credentials"'
 body:
   type: json
   content: "{\r
@@ -14,8 +12,7 @@ body:
     }"
 scripts:
   - type: afterResponse
-    code: "pm.test(\"Invalid credentials should not generate a token\", function ()
-      {\r
+    code: "pm.test(\"Invalid credentials should not generate a token\", function () {\r
 
       \    pm.response.to.have.status(200);\r
 

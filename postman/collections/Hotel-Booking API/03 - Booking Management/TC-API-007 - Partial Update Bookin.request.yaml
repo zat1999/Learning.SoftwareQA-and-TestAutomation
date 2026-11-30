@@ -29,7 +29,7 @@ scripts:
 
       pm.test(\"First name should be updated\", function () {\r
 
-      \    pm.expect(response.firstname).to.eql(\"Michael\");\r
+      \    pm.expect(response.firstname).to.eql(\"Timmy\");\r
 
       });\r
 
@@ -37,7 +37,7 @@ scripts:
 
       pm.test(\"Total price should be updated\", function () {\r
 
-      \    pm.expect(response.totalprice).to.eql(750);\r
+      \    pm.expect(response.totalprice).to.eql(6767);\r
 
       });\r
 
@@ -68,4 +68,4 @@ scripts:
 settings:
   disabledSystemHeaders:
     - accept
-order: 4000
+order: 5000

@@ -84,4 +84,4 @@ scripts:
 settings:
   disabledSystemHeaders:
     - accept
-order: 3000
+order: 4000

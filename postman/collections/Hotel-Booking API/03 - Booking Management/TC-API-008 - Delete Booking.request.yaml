@@ -4,7 +4,15 @@ method: DELETE
 headers:
   Cookie: token={{token}}
   Accept: application/json
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Status code is 201\", function () {\r
+
+      \    pm.response.to.have.status(201);\r
+
+      });"
+    language: text/javascript
 settings:
   disabledSystemHeaders:
     - accept
-order: 5000
+order: 6000
