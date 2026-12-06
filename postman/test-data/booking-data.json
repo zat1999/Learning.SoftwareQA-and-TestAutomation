@@ -1,0 +1,23 @@
+[
+    {
+        "firstname": "John",
+        "lastname": "Doe",
+        "totalprice": 250,
+        "depositpaid": true,
+        "additionalneeds": "Breakfast"
+    },
+    {
+        "firstname": "Alice",
+        "lastname": "Tan",
+        "totalprice": 450,
+        "depositpaid": false,
+        "additionalneeds": "Lunch"
+    },
+    {
+        "firstname": "David",
+        "lastname": "Lee",
+        "totalprice": 700,
+        "depositpaid": true,
+        "additionalneeds": "Dinner"
+    }
+]
