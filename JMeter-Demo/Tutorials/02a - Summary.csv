@@ -1,0 +1,5 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+"GET - Retrieve Single Post (1 User, 1 Second)",1,102,102,102,0.00,0.000%,9.80392,12.68,1.31,1324.0
+"GET - Retrieve Single Post (10 User, 10 Second)",10,118,76,325,73.34,0.000%,1.07227,1.39,0.14,1322.9
+"GET - Retrieve Single Post (10 User, 1 Second)",10,72,54,84,9.25,0.000%,10.24590,13.23,1.37,1322.6
+TOTAL,21,95,54,325,55.71,0.000%,.18837,0.24,0.03,1322.8
